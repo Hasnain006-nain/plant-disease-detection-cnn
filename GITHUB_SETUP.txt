@@ -1,0 +1,23 @@
+═══════════════════════════════════════════════════════════════
+  📋 CREATE GITHUB REPOSITORY NOW
+═══════════════════════════════════════════════════════════════
+
+Your files are ready to upload! I need you to create the repository:
+
+1. Go to: https://github.com/new
+
+2. Fill in:
+   Repository name: plant-disease-detection-cnn
+   Description: 🌿 AI-powered plant disease detection using CNN. 82% accuracy on 9 plant diseases.
+   ✓ Public
+   ✗ DO NOT add README (we already have one)
+   ✗ DO NOT add .gitignore (we already have one)
+   ✗ DO NOT add license (we already have one)
+
+3. Click "Create repository"
+
+4. Come back here and type: "repository created"
+
+Then I'll push all your files automatically!
+
+═══════════════════════════════════════════════════════════════

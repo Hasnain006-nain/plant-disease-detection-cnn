@@ -27,10 +27,11 @@ wheels/
 .ipynb_checkpoints
 
 # Models and data
-models/
-*.h5
-*.pkl
-*.hdf5
+models/*.h5
+models/*.pkl
+models/*.hdf5
+# Keep training history image
+!models/training_history.png
 
 # Dataset (too large for git - upload separately or use Git LFS)
 archive/

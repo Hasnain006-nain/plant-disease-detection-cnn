@@ -125,6 +125,12 @@ The model achieves:
 - Training Accuracy: ~95%+
 - Validation Accuracy: ~90%+
 
+### Training History
+
+![Training History](models/training_history.png)
+
+The graph shows the model's accuracy and loss progression during training, demonstrating consistent improvement and good convergence.
+
 Performance may vary based on:
 - Dataset size and quality
 - Number of training epochs
