@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Models and data
+models/
+*.h5
+*.pkl
+*.hdf5
+
+# Dataset (too large for git - upload separately or use Git LFS)
+archive/
+data/
+dataset/
+
+# Batch scripts (keep these)
+!setup_github.bat
+!push_to_github.bat
+
+# Documentation (keep these)
+!*.md
+!*.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Images
+*.jpg
+*.jpeg
+*.png
+!training_history.png

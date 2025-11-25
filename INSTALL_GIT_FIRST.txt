@@ -1,0 +1,18 @@
+═══════════════════════════════════════════════════════════════
+  ⚠️ GIT NOT INSTALLED - INSTALL IT FIRST
+═══════════════════════════════════════════════════════════════
+
+Git is required to upload to GitHub. Install it now:
+
+1. Download Git for Windows:
+   https://git-scm.com/download/win
+
+2. Run the installer (use default settings, just keep clicking Next)
+
+3. After installation, RESTART this application
+
+4. Come back and tell me "Git is installed"
+
+Then I will automatically upload your project to GitHub!
+
+═══════════════════════════════════════════════════════════════
