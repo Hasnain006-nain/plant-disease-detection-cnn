@@ -199,4 +199,4 @@ For questions or suggestions, please open an issue in the repository.
 - Larger and more diverse datasets
 - More extensive validation
 - Expert consultation for disease identification
-- Regular model updates and retraining
+- Regular model updates and retraining..
